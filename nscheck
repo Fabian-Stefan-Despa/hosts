@@ -7,7 +7,6 @@ fi
 inputname="$1"
 inputip="$2"
 inputDNS="$3"
-shift
 
 val=$(nslookup "$inputname" "$inputDNS" | tr '\n' ' ' | awk '{print $10}')
 if [[ $val == "NXDOMAIN" ]]; then
