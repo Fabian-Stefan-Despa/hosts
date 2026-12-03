@@ -1,5 +1,5 @@
 #!/bin/bash
-
+#fork
 if [ $# -lt 3 ]; then
 	echo "Missing arguments (nust have name, ip and DNS)"
 	exit 1
